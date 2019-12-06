@@ -1,7 +1,7 @@
 The tests require to have installed the following software:
 
 * [Docker](https://docs.docker.com/install/linux/docker-ce/debian/) (v19.03 or higher)
-* [Docker Compose](https://docs.docker.com/compose/install/)) (v1.25 or higher)
+* [Docker Compose](https://docs.docker.com/compose/install/) (v1.25 or higher)
 
 This project includes two test types:
  
