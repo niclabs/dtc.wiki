@@ -19,3 +19,4 @@
   * [DTC](https://github.com/niclabs/dtc)
   * [DTCNode](https://github.com/niclabs/dtcnode)
   * [DTCConfig](https://github.com/niclabs/dtcconfig)
+  * [DHSM-Signer](https://github.com/niclabs/dhsm-signer)
