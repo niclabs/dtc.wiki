@@ -1,15 +1,13 @@
 The configuration file used by the nodes is named `config.yaml` and it can be in the current working directory or in `/etc/dtcnode/` folder. the structure is the following 
 
-(**PLEASE DO NOT USE THIS PUBLIC/PRIVATE KEY PAIR FOR THE SERVER**):
-
 ```yaml
 config:
-  publickey: joWrJO/RhEtOD!h^k@=CKS(OdKobM=K-)&Hdm!5Q
-  privatekey: )oGPU(Uf+B2Lsj[H&hqDXet<n{<GL{0hJ3-X&{Ny
+  publickey: ...
+  privatekey: ...
   host: 0.0.0.0
   port: 8871
   client:
-    publickey: ']pjo$1!oP!??oFYn%{Y:3Jh=dYLX(^c{>r*CMlnW'
+    publickey: ...
     host: 172.17.0.1
     keys:
     - id: 31c19a8d-f254-4cee-8b1c-4b65ec9ccef4
