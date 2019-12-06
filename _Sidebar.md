@@ -1,7 +1,7 @@
 * [Home](https://github.com/niclabs/dtc/wiki)
 * How to use
   * [Compile Library](https://github.com/niclabs/dtc/wiki/Library-Compilation)
-  * [Create Configurations](https://github.com/niclabs/dtc/wiki/Configuration-Files)
+  * [Create Configurations](https://github.com/niclabs/dtc/wiki/Create-Configurations)
   * [Compile Nodes](https://github.com/niclabs/dtc/wiki/Nodes-Compilation)
 * Testing
   * [Library Testing](https://github.com/niclabs/dtc/wiki/Testing-with-Docker)
@@ -10,6 +10,7 @@
   * [With HSM Signer](https://github.com/niclabs/dtc/wiki/Using-DTC-with-HSM-Signer)
   * [With OpenDNSSEC](https://github.com/niclabs/dtc/wiki/Using-DTC-with-OpenDNSSEC)
 * Advanced
+  * [DTCConfig](https://github.com/niclabs/dtc/wiki/DTCConfig)
   * [Client Configuration Files](https://github.com/niclabs/dtc/wiki/Library-Configuration)
   * [Nodes Configuration Files](https://github.com/niclabs/dtc/wiki/Nodes-Configuration)
   * [Network Example](https://github.com/niclabs/dtc/wiki/Network-Example)
