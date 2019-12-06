@@ -17,4 +17,4 @@ If you want some examples about how a file is created for a given network, you c
 
 Finally, you can [compile the node service](https://github.com/niclabs/dtc/wiki/Nodes-Compilation) if you want to use the system with real nodes.
 
-If you only want to test it, you can use the [Automated Tests](https://github.com/niclabs/dtc/wiki/Testing-with-Docker) or the [Quick Node deployment] mode in [dtcnode](https://github.com/niclabs/dtcnode) library.
+If you only want to test it, you can use the [Automated Tests](https://github.com/niclabs/dtc/wiki/Testing-with-Docker) or the [Quick Node deployment](https://github.com/niclabs/dtc/wiki/Quick-Node-Deployment) mode in [dtcnode](https://github.com/niclabs/dtcnode) library.
