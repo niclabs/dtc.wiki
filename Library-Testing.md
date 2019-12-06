@@ -1,9 +1,9 @@
-The tests require to have installed the following software:
+The [dtc](https://github.com/niclabs/dtc) library tests require to have installed the following software:
 
 * [Docker](https://docs.docker.com/install/linux/docker-ce/debian/) (v19.03 or higher)
 * [Docker Compose](https://docs.docker.com/compose/install/) (v1.25 or higher)
 
-This project includes two test types:
+The DTC project includes two test types:
  
  ## dhsm-signer
  This test is in `/tests/dhsm-signer/`, and includes a _Docker Compose_ configuration with five DTC ZMQ nodes, used for
