@@ -1,1 +1,15 @@
-#TODO
+The configuration is created with [dtcconfig](https://github.com/niclabs/dtcconfig).To create a valid configuration, you need to know beforehand the network addresses and ports assigned to each node.
+
+* Execute `go run github.com/niclabs/dtcconfig rsa -t <threshold> -n <node-data> -H <host-public-ip> -d <db-location> -l <log-path>`, where:
+  * `threshold` is the minimum number of nodes that should be able to sign to generate a valid signature
+  * `node-data` is a host:port comma separated list with the public IPs of the nodes and the ports where they are listening to DTC messages
+  * `host-public-ip` is the IP the nodes will see when the host connects to it. 
+  * `db-path` is the path where the HSM DB will be stored. it is recommended to use an absolute path on a folder you have permissions to write.
+  * `log-path` is the path where the log will be stored. If it is not set, the default path set is `/tmp/dtc.log`.
+
+
+The config file will be created in the current directory, and the nodes config files will be created inside `./nodes/` folder. Each config file will be inside a folder named `node_<i>`, with the name `config.yaml`. This files should be used on [dtcnode](https://github.com/niclabs/dtcnode) instances.
+
+It is recommended to move the client `config.yaml` to `/etc/dtc/` folder. Also you can put it on the same folder you execute your PKCS11-enabled application.
+
+Finally, you can [compile the node service](https://github.com/niclabs/dtc/wiki/Nodes-Compilation).
