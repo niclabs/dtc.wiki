@@ -1,7 +1,7 @@
 
 The `docker-compose` file on `docker` folder of [dtcnode](https://github.com/niclabs/dtcnode) project is useful to test the DTC library with nodes deployed on the same machine.
 
-Assuming that `docker` and `docker-compose` are already installed (as following the [Docker Testing] instructions), you need to start the containers with:
+Assuming that `docker` and `docker-compose` are already installed (as following the [Library Testing](https://github.com/niclabs/dtc/wiki/Testing-with-Docker) instructions), you need to start the containers with:
 
 `./docker/test.sh`
 
