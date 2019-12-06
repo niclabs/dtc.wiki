@@ -5,7 +5,7 @@
   * [Compile Nodes](https://github.com/niclabs/dtc/wiki/Nodes-Compilation)
 * Testing
   * [Library Testing](https://github.com/niclabs/dtc/wiki/Testing-with-Docker)
-  * [Deploy Nodes with Docker-Compose]()
+  * [Deploy Nodes with Docker-Compose](https://github.com/niclabs/dtc/wiki/Quick-Node-Deployment)
 * Library Usage
   * [With HSM Signer](https://github.com/niclabs/dtc/wiki/Using-DTC-with-HSM-Signer)
   * [With OpenDNSSEC](https://github.com/niclabs/dtc/wiki/Using-DTC-with-OpenDNSSEC)
