@@ -11,7 +11,7 @@
   * [With HSM Signer](https://github.com/niclabs/dtc/wiki/Using-DTC-with-HSM-Signer)
   * [With OpenDNSSEC](https://github.com/niclabs/dtc/wiki/Using-DTC-with-OpenDNSSEC)
 ### Advanced
-  * [Client Configuration Files](https://github.com/niclabs/dtc/wiki/Library-Configuration)
+  * [Library Configuration Files](https://github.com/niclabs/dtc/wiki/Library-Configuration)
   * [Nodes Configuration Files](https://github.com/niclabs/dtc/wiki/Nodes-Configuration)
   * [Network Example](https://github.com/niclabs/dtc/wiki/Network-Example)
 
