@@ -1,4 +1,4 @@
-There is a special program that creates automatically the system configurations.
+[dtcconfig](https://github.com/niclabs/dtcconfig) is a special program that creates automatically the system configurations.
 
 ## Quick Use Mode
 
