@@ -1,4 +1,4 @@
-# Getting Started
+The first step to install the complete system is to compile the [DTC](https://github.com/niclabs/dtc) library.
 
 ## System Requirements (Recommended)
 
@@ -43,3 +43,5 @@ cd dtc
 ```
 
 The compiled library is called `dtc.so`, and you can copy it or link it to any PKCS11-compatible application.
+
+Now you can [create the configuration files](https://github.com/niclabs/dtc/wiki/Configuration-Files).
