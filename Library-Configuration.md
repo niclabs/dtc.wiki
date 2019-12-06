@@ -1,54 +1,51 @@
-The configuration file is named `config.yaml` and it can be in the current working directory or in `/etc/dtc/` folder. the structure is similar to the following (**PLEASE DO NOT USE THIS PUBLIC/PRIVATE KEY PAIR FOR THE SERVER**):
+The configuration file is named `config.yaml` and it can be in the current working directory or in `/etc/dtc/` folder. 
+
+The structure is the following:
 
 ```yaml
 dtc:
+  logfile: /tmp/dtc.log
   general:
-    logfile: /tmp/dtc.log
     dtc:
-      messagingType: zmq
-      nodesNumber: 5
+      messagingtype: zmq
+      nodesnumber: 5
       threshold: 3
-
     criptoki:
-      manufacturerId: "NICLabs"
-      model: "TCHSM"
-      description: "Implementación de PKCS11"
+      manufacturerid: NICLabs
+      model: dHSM RSA
+      description: Distributed HSM using RSA signatures
       serialnumber: "1"
-      minPinLen: 3
-      maxPinLen: 10
-      maxSessionCount: 5
-      databaseType: sqlite3
+      minpinlength: 3
+      maxpinlength: 10
+      maxsessioncount: 5
+      databasetype: sqlite3
       slots:
-        - label: TCBHSM
-          PIN: 1234
-
+      - label: TCBHSM
+        pin: "1234"
   sqlite3:
     path: db.sqlite3
-
   zmq:
     timeout: 10
-    publicKey: "{0j3IXL0Jw:)K$b1@(1=<8z/joPM.c+EXVBMS>7$"
-    privateKey: "F(/uq@m$}KW>)X=0yKRh}lg!N![Efl<@3<Bbelp3"
+    publickey: ...
+    privatekey: ...
     nodes:
-      - host: 127.0.0.1
-        publicKey: '@?Bpu79j8JG1$BGhUHx@bl?jaLB6Tg].V3XjCHiy'
-        port: 9871
-      - host: 127.0.0.1
-        publicKey:  '{ru14[eTvFFr^o}wL}#J[z4{ci7+P1gHv<on#[{z'
-        port: 9873
-      - host: 127.0.0.1
-        publicKey: '*@tRX8)p=ty]7oZbJZ/Stm>=3Qd{P$[IG?ba>q3f'
-        port: 9875
-      - host: 127.0.0.1
-        publicKey: pZd<H6rhZ:3Eky<5A=Gvq]BLHL^a-@H+)tP?L-+7
-        port: 9877
-      - host: 127.0.0.1
-        publicKey: WEz4<>x8dul]2ELx$r60C-gTVf0O8=M>Z7ZV%ihW
-        port: 9879
+    - publickey: ...
+      host: 172.17.1.11
+      port: 2030
+    - publickey: ...
+      host: 172.17.1.12
+      port: 2030
+    - publickey: ...
+      host: 172.17.1.13
+      port: 2030
+    - publickey: ...
+      host: 172.17.1.14
+      port: 2030
+    - publickey: ...
+      host: 172.17.1.15
+      port: 2030
   ```
-The complete config tree is under a `dtc` key.
-
-It has a mandatory section, called `general`, where we currently define three variables:
+The complete config tree is under a `dtc` key. It has a mandatory section, called `general`, where we currently define three variables:
 * `logfile` is the absolute path where the log is going to be saved. If empty or undefined, the log will be printed on
  the stderr of the program which is using the library.
 * `dtc` represents the specific configuration used by the server. It defines a `messagingType` (Currently, only ZMQ), a 
@@ -73,8 +70,8 @@ Also, there are two extra configurations outside `general` option:
  * `timeout` represents the maximum time a node should be waited to declare it as non responsive.
  * `publicKey` represents a Base85 public key used by _ZMQ CURVE Auth_ mode. The nodes should communicate in this mode
   to send and receive encripted messages.
- * `host` represents the local IP where the ZMQ server will bind.
- * `port` represents the local TCP port where the ZMQ server will bind.
+ * `privateKey` represents a Base85 public key used by _ZMQ CURVE Auth_ mode. The nodes should communicate in this mode
+  to send and receive encripted messages.
  * `nodes` is a list of dictionaries with node information. This list must be of the same size as the `nodesNumber`
   variable in `general.dtc`. Each node is represented by `host`, `port` and `publicKey` parameters (IP/Port/Public Key of the node).
 * **Storage Configurations**: They define the options for the storage driver. Currently, `sqlite3` is the only 
