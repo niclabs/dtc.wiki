@@ -1,3 +1,4 @@
+* [Home](https://github.com/niclabs/dtc/wiki)
 * How to use
   * [Compile Library](https://github.com/niclabs/dtc/wiki/Library-Compilation)
   * [Create Configurations](https://github.com/niclabs/dtc/wiki/Configuration-Files)
