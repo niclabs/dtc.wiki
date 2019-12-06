@@ -1,1 +1,1 @@
-[NIC Research Labs](https://niclabs.cl)
+[NIC Research Labs](https://niclabs.cl) - [Universidad de Chile](https://uchile.cl)
