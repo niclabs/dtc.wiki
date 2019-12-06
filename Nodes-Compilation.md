@@ -45,6 +45,6 @@ go build
 
 The program will be named `dtcnode` and it will be compiled on the same folder as the cloned git repository. You can copy this program to other nodes with the same architecture
 
-Finally, you need to copy all the node configuration files that were created [in the last step](https://github.com/niclabs/dtc/wiki/Configuration-Files) ti each node. It's recommended that you copy them to `/etc/dtcnode` folder, giving only the user that will run the service reading and writing permissions, because this file is also used to save the key shares managed.
+Finally, you need to copy all the node configuration files that were created [in the last step](https://github.com/niclabs/dtc/wiki/Configuration-Files) to each node. It's recommended that you copy them to `/etc/dtcnode` folder, giving only the user that will run the service reading and writing permissions, because this file is also used to save the key shares managed.
 
 Now you can use the library with a Signer tool. We have configuration examples for [HSM Signer](https://github.com/niclabs/dtc/wiki/Using-DTC-with-HSM-Signer) and [OpenDNSSEC](https://github.com/niclabs/dtc/wiki/Using-DTC-with-OpenDNSSEC).
