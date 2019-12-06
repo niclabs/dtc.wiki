@@ -12,4 +12,6 @@ The config file will be created in the current directory, and the nodes config f
 
 It is recommended to move the client `config.yaml` to `/etc/dtc/` folder. Also you can put it on the same folder you execute your PKCS11-enabled application.
 
-Finally, you can [compile the node service](https://github.com/niclabs/dtc/wiki/Nodes-Compilation).
+Finally, you can [compile the node service](https://github.com/niclabs/dtc/wiki/Nodes-Compilation) if you want to use the system with real nodes.
+
+If you only want to test it, you can use the [Automated Tests](https://github.com/niclabs/dtc/wiki/Testing-with-Docker) or the [Quick Node deployment] mode in [dtcnode](https://github.com/niclabs/dtcnode) library.
