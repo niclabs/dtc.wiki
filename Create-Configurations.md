@@ -11,6 +11,8 @@ The config file will be created in the current directory, and the nodes config f
 
 It is recommended to move the client `config.yaml` to `/etc/dtc/` folder. Also you can put it on the same folder you execute your PKCS11-enabled application.
 
+For more information about the arguments, you can visit the [dtcconfig](https://github.com/niclabs/dtcconfig) repository.
+
 If you want some examples about how a file is created for a given network, you can see our [network example](https://github.com/niclabs/dtc/wiki/Network-Example).
 
 Finally, you can [compile the node service](https://github.com/niclabs/dtc/wiki/Nodes-Compilation) if you want to use the system with real nodes.
