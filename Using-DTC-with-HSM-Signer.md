@@ -1,4 +1,4 @@
-[hsm-tools](https://github.com/niclabs/hsm-tools) is a set of tools for zone digest and DNSSEC zone signer. Their building instructions are on the [project README].
+[hsm-tools](https://github.com/niclabs/hsm-tools) is a set of tools for zone digest and DNSSEC zone signer. Their building instructions are at [https://github.com/niclabs/hsm-tools/blob/master/README.md].
 
 ## How to use it with DTC
 
