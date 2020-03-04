@@ -44,4 +44,4 @@ cd dtc
 
 The compiled library is called `dtc.so`, and you can copy it or link it to any PKCS11-compatible application.
 
-Now you need to [create the configuration files](https://github.com/niclabs/dtc/wiki/Configuration-Files).
+Now you need to [create the configuration files](https://github.com/niclabs/dtc/wiki/Create-Configurations).
