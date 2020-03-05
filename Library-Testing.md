@@ -27,7 +27,7 @@ showing a message reporting that on standard output.
  To execute this tests, first you need to compile the shared object and start the dockered nodes, executing 
  `./tests/pkcs11-test/test.sh` on the project root file. 
   
- Finally, you need to execute the tests. This can be accomplished executing `go test github.com/niclabs/dtc/v2/tests/pkcs11-test`.
+ Finally, you need to execute the tests. This can be accomplished executing `go test github.com/niclabs/dtc/v3/tests/pkcs11-test`.
  on a separate terminal.
  
  If all the tests pass, the library is well compiled.
