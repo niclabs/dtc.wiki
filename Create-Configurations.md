@@ -1,6 +1,6 @@
 The configuration is created with [dtcconfig](https://github.com/niclabs/dtcconfig).To create a valid configuration, you need to know beforehand the network addresses and ports assigned to each node.
 
-* Execute `go run github.com/niclabs/dtcconfig rsa -t <threshold> -n <node-data> -H <host-public-ip> -d <db-location> -l <log-path>`, where:
+* Execute `go run github.com/niclabs/dtcconfig create -t <threshold> -n <node-data> -H <host-public-ip> -d <db-location> -l <log-path>`, where:
   * `threshold` is the minimum number of nodes that should be able to sign to generate a valid signature
   * `node-data` is a host:port comma separated list with the public IPs of the nodes and the ports where they are listening to DTC messages
   * `host-public-ip` is the IP the nodes will see when the host connects to it. 
