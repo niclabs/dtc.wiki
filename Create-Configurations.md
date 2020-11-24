@@ -8,9 +8,9 @@ The configuration is created with [dtcconfig](https://github.com/niclabs/dtcconf
   * `db-path` is the path where the HSM DB will be stored. it is recommended to use an absolute path on a folder you have permissions to write.
   * `log-path` is the path where the log will be stored. If it is not set, the default path set is `/tmp/dtc.log`.
 
-The config file will be created in the current directory, and the nodes config files will be created inside `./nodes/` folder. Each config file will be inside a folder named `node_<i>`, with the name `config.yaml`. This files should be used on [dtcnode](https://github.com/niclabs/dtcnode) instances.
+The client config file will be created in the current directory with the name `dtc-config.yaml`, and the nodes configuration files will be created inside `./nodes/` folder. Each node config file will be inside a folder named `node_<i>`, with the name `dtcnode-config.yaml`. This files should be used on [dtcnode](https://github.com/niclabs/dtcnode) instances.
 
-It is recommended to move the client `config.yaml` to `/etc/dtc/` folder. Also you can put it on the same folder you execute your PKCS11-enabled application.
+It is recommended to move the client config file to `/etc/dtc/` folder. Also you can put it on the same folder you execute your PKCS11-enabled application.
 
 For more information about the arguments, you can visit the [dtcconfig](https://github.com/niclabs/dtcconfig) repository.
 
