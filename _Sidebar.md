@@ -8,7 +8,7 @@
   * [Library Testing](https://github.com/niclabs/dtc/wiki/Library-Testing)
   * [Deploy Nodes with Docker-Compose](https://github.com/niclabs/dtc/wiki/Quick-Node-Deployment)
 ### Library Usage
-  * [With dns-tools](https://github.com/niclabs/dtc/wiki/Using-DTC-with-HSM-Signer)
+  * [With dns-tools](https://github.com/niclabs/dtc/wiki/Using-DTC-with-dns-tools)
   * [With OpenDNSSEC](https://github.com/niclabs/dtc/wiki/Using-DTC-with-OpenDNSSEC)
 ### Advanced
   * [Library Configuration Files](https://github.com/niclabs/dtc/wiki/Library-Configuration)
