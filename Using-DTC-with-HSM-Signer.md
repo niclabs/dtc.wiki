@@ -1,4 +1,4 @@
-[hsm-tools](https://github.com/niclabs/hsm-tools) is a set of tools for zone digest and DNSSEC zone signer. Their building instructions are in the project's [README](https://github.com/niclabs/hsm-tools/blob/master/README.md).
+[dns-tools](https://github.com/niclabs/dns-tools) is a set of tools for zone digest and DNSSEC zone signer. Their building instructions are in the project's [README](https://github.com/niclabs/hsm-tools/blob/master/README.md).
 
 ## How to use it with DTC
 
@@ -6,4 +6,4 @@ First, you have to have the [library compiled](https://github.com/niclabs/dtc/wi
 
 Then, you need to set the `-p` parameter to point to the `dtc.so` library location.
 
-Finally, you execute the dHSM-signed as explained on its README.
+Finally, you execute the dns-tools `sign` as explained on its [README](https://github.com/niclabs/dns-tools).
