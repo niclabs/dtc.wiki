@@ -6,11 +6,11 @@ The [dtc](https://github.com/niclabs/dtc) library tests require to have installe
 The DTC project includes two test types:
  
  ## dns-tools
- This test is in `/tests/hsm-tools/`, and includes a _Docker Compose_ configuration with five DTC ZMQ nodes, used for
+ This test is in `/tests/dns-tools/`, and includes a _Docker Compose_ configuration with five DTC ZMQ nodes, used for
   signing a DNSSEC zone with [dns-tools](https://github.com/niclabs/dns-tools). 
 
 To run the integration test, run
-`./tests/hsm-tools/test.sh`. This test tries to sign the `example.com` zone shown in `tests/hsm-tools/dtc/example.com`. 
+`./tests/dns-tools/test.sh`. This test tries to sign the `example.com` zone shown in `tests/dns-tools/dtc/example.com`. 
 The standard output of the command will show the output sent by the nodes (node1,node2,node3,node4,node5) and the `client`.
 The system is working correctly if after launching the nodes (5-10 minutes) the `client` achieves to sign `example.com`,
 showing a message reporting that on standard output.
